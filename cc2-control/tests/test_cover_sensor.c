@@ -129,6 +129,7 @@ static void test_rewrite(void) {
     char *removed = rewrite(added, 0);
     assert(removed && !strcmp(removed, AUTOSAVE));
     free(removed);
+    free(added);
     removed = rewrite(AUTOSAVE, 0);
     assert(removed && !strcmp(removed, AUTOSAVE));
     free(removed);
